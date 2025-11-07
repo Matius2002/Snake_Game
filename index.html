@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-wrapper">
+    <h1>🐍 Snake Game</h1>
+
+    <section class="hud">
+      <div>Puntaje: <span id="score">0</span></div>
+      <div>Récord: <span id="highScore">0</span></div>
+      <div>Velocidad: <span id="speed">8</span> FPS</div>
+    </section>
+
+    <canvas id="game" width="480" height="480" aria-label="Lienzo del juego"></canvas>
+
+    <section class="controls">
+      <button id="btnStartPause">Iniciar</button>
+      <button id="btnReset">Reiniciar</button>
+    </section>
+
+    <details class="help">
+      <summary>¿Cómo jugar?</summary>
+      <ul>
+        <li>Flechas o WASD para moverte.</li>
+        <li>Barra espaciadora: Pausar/Reanudar.</li>
+        <li>No choques con las paredes ni contigo mismo.</li>
+      </ul>
+    </details>
+
+    <!-- Controles táctiles (opcional para móvil) -->
+    <div class="touch-controls" aria-hidden="true">
+      <button data-dir="up">▲</button>
+      <div>
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
